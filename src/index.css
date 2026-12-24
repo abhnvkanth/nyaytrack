@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #002045;
+  --color-primary-container: #1a365d;
+  --color-on-primary: #ffffff;
+  --color-secondary: #006a63;
+  --color-secondary-container: #d2f4ef;
+  --color-on-secondary-container: #003733;
+  --color-success: #1b6b3a;
+  --color-success-container: #d7f5e3;
+  --color-warning: #8c5000;
+  --color-warning-container: #ffe8cc;
+  --color-error: #ba1a1a;
+  --color-background: #faf9fd;
+  --color-surface: #ffffff;
+  --color-surface-low: #f4f3f7;
+  --color-surface-container: #efedf1;
+  --color-text: #1a1c1e;
+  --color-muted: #43474e;
+  --color-outline: #74777f;
+  --color-outline-variant: #c4c6cf;
+  --font-display: "Archivo", sans-serif;
+  --font-body: "Lato", sans-serif;
+  --font-mono: "Spline Sans Mono", monospace;
+  --font-devanagari: "Noto Sans Devanagari", sans-serif;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-page-margin: 24px;
+}
+
+@layer base {
+  * { box-sizing: border-box; }
+  body { margin: 0; min-width: 320px; background: var(--color-background); color: var(--color-text); font-family: var(--font-body); }
+  button, input, select, textarea { font: inherit; }
+  button, a { transition: color 120ms ease-out, background-color 120ms ease-out, border-color 120ms ease-out, opacity 120ms ease-out; }
+}
+
+.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24; }
+.card { border: 1px solid var(--color-outline-variant); border-radius: var(--radius-md); background: var(--color-surface); box-shadow: 0 2px 10px rgb(0 32 69 / 4%); }
+.focus-ring:focus-visible { outline: 3px solid #80d5cb; outline-offset: 2px; }
