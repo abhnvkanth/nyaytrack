@@ -1,4 +1,5 @@
 # NyayTrack
+AI-Powered Court Case Tracking and Legal Communication Platform NyayTrack is an intelligent web-based platform designed to help Indian citizens easily track court cases, receive automated hearing reminders and understand complex legal proceedings.
 
 > **Hackathon prototype in active development**  
 > A clearer way for people in India to follow court cases, hearing dates, and reminders.
